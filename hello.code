@@ -1,0 +1,5 @@
+msg = "Hello"
+
+function sayMsg()
+	print(msg)
+end
